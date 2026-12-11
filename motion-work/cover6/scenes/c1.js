@@ -15,7 +15,12 @@ MOTION.scene({ id: 'c1', start: 0, end: 1,
     X.save(); X.strokeStyle = P.acc; X.lineWidth = 22; X.globalAlpha = 0.9; X.beginPath(); X.arc(540, cy, R, 0, 6.283); X.stroke();
     X.lineCap = 'round'; X.beginPath(); X.moveTo(540 + R * 0.7, cy - R * 0.7); X.lineTo(540 - R * 0.7, cy + R * 0.7); X.stroke(); X.restore();
     X.save(); X.fillStyle = P.bg; X.globalAlpha = 0.93; X.beginPath(); X.roundRect(170, cy - 100, 740, 200, 30); X.fill(); X.restore();
-    ctx.text(X, 'العَتيرة', 540, cy + 4, { family: FAM, weight: 900, size: 200, color: P.acc });
+    ctx.text(X, 'العتيرة', 540, cy + 4, { family: FAM, weight: 900, size: 200, color: P.acc });
+    // فتحة واضحة فوق العين (خط Tajawal يصغّرها ويلصقها باللام)
+    X.save(); X.font = ctx.font(FAM, 900, 200);
+    const W = X.measureText('العتيرة').width, wAl = X.measureText('ال').width, wA = X.measureText('عـ').width;
+    const fx = 628, fy = cy - 146;
+    X.translate(fx, fy); X.rotate(-0.38); X.fillStyle = P.ink; X.beginPath(); X.roundRect(-30, -9, 60, 18, 9); X.fill(); X.restore();
     // ختم «في رجب» مع هلال
     X.save(); X.translate(540, 1300); X.rotate(-0.06);
     X.fillStyle = P.bg; X.beginPath(); X.roundRect(-230, -72, 460, 144, 20); X.fill();

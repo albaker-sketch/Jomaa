@@ -1,0 +1,111 @@
+[
+ {
+  "type": "whoosh",
+  "at": "scene:s2",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s3",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s4",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s6",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "slide",
+  "at": "scene:s5",
+  "gain": 0.3
+ },
+ {
+  "type": "pop",
+  "at": "word:l2:1",
+  "gain": 0.2
+ },
+ {
+  "type": "pop",
+  "at": "word:l2:1+0.45",
+  "gain": 0.2
+ },
+ {
+  "type": "pop",
+  "at": "word:l2:1+0.9",
+  "gain": 0.2
+ },
+ {
+  "type": "tick",
+  "at": "word:l1:5",
+  "gain": 0.25
+ },
+ {
+  "type": "tick",
+  "at": "word:l1:7",
+  "gain": 0.25
+ },
+ {
+  "type": "shimmer",
+  "at": "word:l3:5",
+  "gain": 0.2
+ },
+ {
+  "type": "tick",
+  "at": "word:l4:4",
+  "gain": 0.3
+ },
+ {
+  "type": "tick",
+  "at": "word:l5:1",
+  "gain": 0.3
+ },
+ {
+  "type": "shimmer",
+  "at": "word:l6:4",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "word:l7:4",
+  "gain": 0.28
+ },
+ {
+  "type": "tick",
+  "at": "word:l7:5",
+  "gain": 0.28
+ },
+ {
+  "type": "pop",
+  "at": "word:l8:1",
+  "gain": 0.25
+ },
+ {
+  "type": "impact",
+  "at": "word:l9:2",
+  "gain": 0.35
+ },
+ {
+  "type": "pop",
+  "at": "word:l10:1",
+  "gain": 0.22
+ },
+ {
+  "type": "pop",
+  "at": "word:l11:0",
+  "gain": 0.22
+ },
+ {
+  "type": "shimmer",
+  "at": "line-end:l11+1.0",
+  "gain": 0.22
+ }
+]

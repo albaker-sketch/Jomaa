@@ -1,0 +1,164 @@
+[
+ {
+  "type": "whoosh",
+  "at": "scene:s2",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s3",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s4",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s5",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s6",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s7",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s8",
+  "gain": 0.18,
+  "dur": 0.6
+ },
+ {
+  "type": "shimmer",
+  "at": "word:l1:7",
+  "gain": 0.2
+ },
+ {
+  "type": "swoosh-pass",
+  "at": "word:l1:10",
+  "gain": 0.18
+ },
+ {
+  "type": "impact",
+  "at": "word:l2:2",
+  "gain": 0.3
+ },
+ {
+  "type": "pop",
+  "at": "word:l2:3",
+  "gain": 0.2
+ },
+ {
+  "type": "impact",
+  "at": "word:l2:4",
+  "gain": 0.3
+ },
+ {
+  "type": "impact",
+  "at": "word:l3:1",
+  "gain": 0.3
+ },
+ {
+  "type": "pop",
+  "at": "word:l4:2",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "line:l7",
+  "gain": 0.25
+ },
+ {
+  "type": "tick",
+  "at": "line:l8",
+  "gain": 0.25
+ },
+ {
+  "type": "tick",
+  "at": "line:l9",
+  "gain": 0.25
+ },
+ {
+  "type": "tick",
+  "at": "word:l10:1+0.0",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "word:l10:1+0.5",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "word:l11:2+0.0",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "word:l11:2+0.45",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "word:l11:2+0.9",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "word:l11:2+1.35",
+  "gain": 0.22
+ },
+ {
+  "type": "pop",
+  "at": "word:l12:2",
+  "gain": 0.22
+ },
+ {
+  "type": "pop",
+  "at": "word:l14:2",
+  "gain": 0.25
+ },
+ {
+  "type": "impact",
+  "at": "word:l15:0",
+  "gain": 0.28
+ },
+ {
+  "type": "impact",
+  "at": "word:l15:1",
+  "gain": 0.28
+ },
+ {
+  "type": "impact",
+  "at": "word:l15:2",
+  "gain": 0.28
+ },
+ {
+  "type": "slide",
+  "at": "word:l17:4",
+  "gain": 0.25
+ },
+ {
+  "type": "pop",
+  "at": "word:l18:3",
+  "gain": 0.22
+ },
+ {
+  "type": "shimmer",
+  "at": "line-end:l19+1.0",
+  "gain": 0.22
+ }
+]

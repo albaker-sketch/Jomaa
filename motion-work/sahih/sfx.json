@@ -73,11 +73,6 @@
  },
  {
   "type": "shimmer",
-  "at": "word:l11:1",
-  "gain": 0.22
- },
- {
-  "type": "shimmer",
   "at": "line-end:l11+1.0",
   "gain": 0.22
  }

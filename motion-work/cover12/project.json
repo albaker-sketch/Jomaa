@@ -1,0 +1,39 @@
+{
+ "name": "cover",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 90,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#221913",
+  "ink": "#EFE2C4",
+  "acc": "#D9A955",
+  "clay": "#B5463C",
+  "hi": "#8A6A45",
+  "mut": "#A8957A",
+  "onAcc": "#221913"
+ },
+ "fonts": {
+  "display": "Tajawal",
+  "body": "Tajawal",
+  "num": "Tajawal"
+ },
+ "images": {
+  "logo": "assets/logo.png"
+ },
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.12
+ },
+ "scenes": [
+  {
+   "id": "c1",
+   "file": "scenes/c1.js",
+   "start": 0,
+   "end": 1
+  }
+ ],
+ "duration": 1
+}

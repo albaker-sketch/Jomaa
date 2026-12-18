@@ -1,0 +1,134 @@
+{
+ "name": "رسالة عمر — aj_albaker",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "bpm": 90,
+ "beatsPerBar": 4,
+ "beatOffset": 0,
+ "palette": {
+  "bg": "#221913",
+  "ink": "#EFE2C4",
+  "acc": "#D9A955",
+  "clay": "#B5463C",
+  "hi": "#8A6A45",
+  "mut": "#A8957A",
+  "onAcc": "#221913"
+ },
+ "fonts": {
+  "display": "Tajawal",
+  "body": "Tajawal",
+  "num": "Tajawal"
+ },
+ "images": {
+  "logo": "assets/logo.png",
+  "logoSand": "assets/logo_sand.png"
+ },
+ "post": {
+  "grain": 0.03,
+  "vignette": 0.12
+ },
+ "timing": {
+  "keepOriginal": true,
+  "snap": "none",
+  "startPad": 0,
+  "tail": 4.5
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "file": "scenes/s1.js",
+   "lines": [
+    "l1",
+    "l2"
+   ]
+  },
+  {
+   "id": "s2",
+   "file": "scenes/s2.js",
+   "lines": [
+    "l3",
+    "l4"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s3",
+   "file": "scenes/s3.js",
+   "lines": [
+    "l5",
+    "l6"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s4",
+   "file": "scenes/s4.js",
+   "lines": [
+    "l7",
+    "l8",
+    "l9"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s5",
+   "file": "scenes/s5.js",
+   "lines": [
+    "l10",
+    "l11"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s6",
+   "file": "scenes/s6.js",
+   "lines": [
+    "l12",
+    "l13"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s7",
+   "file": "scenes/s7.js",
+   "lines": [
+    "l14",
+    "l15",
+    "l16",
+    "l17"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  },
+  {
+   "id": "s8",
+   "file": "scenes/s8.js",
+   "lines": [
+    "l18",
+    "l19"
+   ],
+   "transition": {
+    "type": "crossfade",
+    "dur": 0.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+[
+ {
+  "type": "pop",
+  "at": 0.3,
+  "gain": 0.2
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s2",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s3",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s4",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s5",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s6",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s7",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "whoosh",
+  "at": "scene:s8",
+  "gain": 0.14,
+  "dur": 0.6
+ },
+ {
+  "type": "pop",
+  "at": "word:l2:0+0.6",
+  "gain": 0.2
+ },
+ {
+  "type": "pop",
+  "at": "word:l4:6",
+  "gain": 0.2
+ },
+ {
+  "type": "swoosh-pass",
+  "at": "word:l5:2",
+  "gain": 0.14
+ },
+ {
+  "type": "swoosh-pass",
+  "at": "line:l12",
+  "gain": 0.16
+ },
+ {
+  "type": "pop",
+  "at": "word:l12:4+0.3",
+  "gain": 0.22
+ },
+ {
+  "type": "tick",
+  "at": "line:l14",
+  "gain": 0.18
+ },
+ {
+  "type": "tick",
+  "at": "line:l16",
+  "gain": 0.18
+ },
+ {
+  "type": "impact",
+  "at": "word:l19:0+0.1",
+  "gain": 0.24
+ }
+]
